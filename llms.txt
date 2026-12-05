@@ -1,0 +1,19 @@
+# live-poll-edtech-python
+
+> A typed Python live poll workflow with learner deadlines and educator reporting.
+
+## What this repository proves
+
+User outcome: A focused deadline decision and runnable classroom poll workflow.
+Use case: live classroom polls
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.realtime.publish`
+
+Infrai capabilities used: realtime.channel.create, realtime.publish
+Runnable entry points: see README.md
+Verification sources: `tests/test_poll_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
